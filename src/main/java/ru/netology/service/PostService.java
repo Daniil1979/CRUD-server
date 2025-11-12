@@ -17,7 +17,7 @@ public class PostService {
     }
 
     public Post getById(long id) {
-        return repository.getById(id); // уже бросает NotFoundException
+        return repository.getById(id);
     }
 
     public Post save(Post post) {
