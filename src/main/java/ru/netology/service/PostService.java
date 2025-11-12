@@ -1,10 +1,12 @@
 package ru.netology.service;
 
+import org.springframework.stereotype.Service;
 import ru.netology.model.Post;
 import ru.netology.repository.PostRepository;
 
 import java.util.List;
 
+@Service
 public class PostService {
     private final PostRepository repository;
 
@@ -17,7 +19,7 @@ public class PostService {
     }
 
     public Post getById(long id) {
-        return repository.getById(id); // уже бросает NotFoundException
+        return repository.getById(id);
     }
 
     public Post save(Post post) {
